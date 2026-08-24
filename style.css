@@ -1,0 +1,13 @@
+body {
+	background-color: #111111;
+	display: flex;
+	flex-flow: wrap;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+p {
+	color: #C6FF29;
+	font-family: Helvetica;
+
+}
