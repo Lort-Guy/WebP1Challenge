@@ -1,20 +1,67 @@
+
 body {
 	background-color: #111111;
-	display: flex;
-	flex-flow: column wrap;
-	justify-content: center;
-	align-items: center;
+	
+
+	
+	
+
 }
 
+img{
+	display: block;
+	margin: auto;
+	
+}
 p {
 	color: #C6FF29;
 	font-family: Helvetica;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	align-self: center;
+	
 
 }
 h1 {
 	color: #ffffff;
 	font-family: Lobster;
 	font-size: 48pt;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
 	
 	
+}
+
+nav {
+	display: flex;
+	justify-content: flex-start;
+	
+}
+
+a {
+	display:flex;
+	flex-wrap: nowrap;
+	background-color: #ff00ff;
+	margin: 5px 5px;
+	width: 5vw;
+	height: 3vw;
+	align-items: center;
+	justify-content:center;
+	
+	
+
+}
+
+form {
+	display: flex;
+	flex-flow: column wrap;
+	align-items: center;
+	margin: auto;
+}
+label {
+	color: #ffffff;
 }
