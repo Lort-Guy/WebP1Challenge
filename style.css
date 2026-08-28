@@ -26,7 +26,7 @@ p {
 }
 h1 {
 	color: #ffffff;
-	font-family: Lobster;
+	font-family: Helvetica;
 	font-size: 48pt;
 	display: flex;
 	align-items: center;
@@ -38,22 +38,36 @@ h1 {
 
 nav {
 	display: flex;
-	justify-content: flex-start;
+	justify-content: center;
 	
 }
 
-a {
+nav a {
 	display:flex;
 	flex-wrap: nowrap;
-	background-color: #ff00ff;
+	background-color: #60b0f4;
 	margin: 5px 5px;
 	width: 5vw;
 	height: 3vw;
 	align-items: center;
 	justify-content:center;
-	
+	text-decoration: none;
+	color: #000000;	
 	
 
+}
+
+nav a.active {
+	text-decoration: overline underline;
+	background-color: #1f8abf;
+	color: #ffffff;
+	font-family: Helvetica;
+}
+
+nav a:hover {
+	background-color: #1f8abf;
+	color: #ffffff;
+	font-family: Helvetica;
 }
 
 form {
@@ -64,4 +78,32 @@ form {
 }
 label {
 	color: #ffffff;
+}
+
+div a {
+	display: flex;
+	justify-content: center;
+	background-color: #60b0f4;
+	margin: 5px;
+	width: 10vw;
+	height: 5vw;
+	text-decoration: none;
+	text-align: center;
+	align-items: center;
+	color: #000000;	
+	font-family: Helvetica;
+}
+
+div a:hover {
+	background-color: #1f8abf;
+	color: #ffffff;
+	
+}
+ol{
+	color: #000000;
+	list-style: none;
+}
+span {
+	color: #ffffff;
+	font-weight: bold;
 }
